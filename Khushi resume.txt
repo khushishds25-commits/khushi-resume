@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Resume</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+    }
+    .container {
+        max-width: 800px;
+        margin: 20px auto;
+        background: #fff;
+        padding: 20px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .header {
+        text-align: center;
+    }
+    .header img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+    h1 {
+        margin: 10px 0 5px;
+    }
+    h2 {
+        color: #333;
+        border-bottom: 2px solid #ddd;
+        padding-bottom: 5px;
+    }
+    .section {
+        margin-bottom: 20px;
+    }
+    ul {
+        list-style-type: none;
+        padding: 0;
+    }
+    ul li {
+        padding: 5px 0;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header Section -->
+    <div class="header">
+        <img src="https://via.placeholder.com/120" alt="Profile Picture">
+        <h1>Khushi Shahu</h1>
+        <p>Email: Khushishahu05@gmail.com | Phone: +91 9307750634</p>
+        <p>LinkedIn: linkedin.com/in/Khushishahu</p>
+    </div>
+
+    <!-- Summary -->
+    <div class="section">
+        <h2>Profile Summary</h2>
+        <p>In first year btech branch CSE(DS).</p>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            <li>Tellecaller</li>
+            <li>Data Entry</li>
+        </ul>
+    </div>
+
+    <!-- Experience -->
+    <div class="section">
+        <h2>Work Experience</h2>
+        <h3>In first year btech branch CSE(DS).</h3>
+        <p><em>March 2026 - Present</em></p>
+        <ul>
+            <li>Data Entry</li>
+            <li>Fresher.</li>
+        </ul>
+
+        <h3>Tellecaller</h3>
+        <p><em>June 2025 - July 2025</em></p>
+        <ul>
+            <li>Customber care.</li>
+            <li>1 Month Experience.</li>
+        </ul>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+        <h2>Education</h2>
+        <p>B.Tech in Computer Science(Data Science) in first year - SB Jain Institute of Technology,Management & Research,Nagpur. (2025 - 2026)</p>
+    </div>
+
+    <!-- Hobbies -->
+    <div class="section">
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Photography</li>
+            <li>Traveling</li>
+            <li>Painting</li>
+            <li>Dancing</li>
+            <li>Reading Book</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
+
+
